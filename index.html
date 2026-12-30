@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Fractal is a private, native Minecraft Java Edition launcher for Windows and Linux. Manage instances, mods, shaders and skins with no Fractal account or analytics.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; font-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Fractal — A private launcher for Minecraft Java Edition</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="site.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="download-icon" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></symbol>
+    <symbol id="code-icon" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></symbol>
+    <symbol id="expand-icon" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6M4 14v6h6"/></symbol>
+    <symbol id="play-icon" viewBox="0 0 24 24"><path d="M6 4l13 8-13 8Z" fill="currentColor"/></symbol>
+    <symbol id="replay-icon" viewBox="0 0 24 24"><path d="M3 5v6h6m-6 0a9 9 0 1 1 2.5 7"/></symbol>
+    <symbol id="close-icon" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="home-icon" viewBox="0 0 24 24"><path d="M4 9.5 12 3l8 6.5V19a2 2 0 0 1-2 2h-4v-8h-4v8H6a2 2 0 0 1-2-2Z"/></symbol>
+    <symbol id="grid-icon" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.4"/><rect x="14" y="3" width="7" height="7" rx="1.4"/><rect x="3" y="14" width="7" height="7" rx="1.4"/><rect x="14" y="14" width="7" height="7" rx="1.4"/></symbol>
+    <symbol id="layers-icon" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+    <symbol id="shirt-icon" viewBox="0 0 24 24"><path d="m8 3-6 2-1 6 5 1v9h12v-9l5-1-1-6-6-2c0 4-8 4-8 0Z"/></symbol>
+    <symbol id="mods-icon" viewBox="0 0 24 24"><path d="m3 7 9-5 9 5v10l-9 5-9-5Zm0 0 9 5 9-5m-9 5v10m4.5-12.5-9-5"/></symbol>
+  </svg>
+
+  <header class="wrap masthead">
+    <a class="brand" href="#top" aria-label="Fractal home"><img src="assets/mark.svg" width="34" height="33" alt="">Fractal</a>
+    <nav aria-label="Main navigation">
+      <a href="#tour">Features</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#performance">Speed test</a>
+      <a href="#compare">vs Lunar</a>
+      <a href="#downloads">Download</a>
+    </nav>
+    <a class="code-link" href="downloads/Fractal-4.0-Source.zip" download><svg aria-hidden="true"><use href="#code-icon"/></svg>Source code</a>
+  </header>
+
+  <main id="main">
+    <div class="hero">
+      <div class="wrap hero-layout">
+        <div class="copy">
+          <div class="version"><i aria-hidden="true"></i> Fractal 4.0</div>
+          <h1>Your worlds.<br><span>Your business.</span></h1>
+          <p>A private launcher for Minecraft Java Edition. Manage mods, shaders and skins without a Fractal account or launcher analytics.</p>
+          <div class="cta-row">
+            <a class="cta" href="#downloads" data-download><svg aria-hidden="true"><use href="#download-icon"/></svg>Download Fractal</a>
+            <span>Windows &amp; Linux</span>
+          </div>
+        </div>
+        <div class="optics" aria-hidden="true">
+          <div class="aura"></div>
+          <img class="prism" src="assets/prism.svg" alt="" width="480" height="460" fetchpriority="high">
+          <canvas></canvas>
+        </div>
+      </div>
+    </div>
+
+    <section class="wrap tour" id="tour" aria-label="Explore the launcher">
+      <div class="tabs" role="tablist" aria-label="Launcher screenshots">
+        <button type="button" role="tab" aria-selected="true" id="tab-home" aria-controls="slide-home"><svg aria-hidden="true"><use href="#home-icon"/></svg>Home</button>
+        <button type="button" role="tab" aria-selected="false" id="tab-instances" aria-controls="slide-instances" tabindex="-1"><svg aria-hidden="true"><use href="#grid-icon"/></svg>Instances</button>
+        <button type="button" role="tab" aria-selected="false" id="tab-mods" aria-controls="slide-mods" tabindex="-1"><svg aria-hidden="true"><use href="#mods-icon"/></svg>Mods</button>
+        <button type="button" role="tab" aria-selected="false" id="tab-shaders" aria-controls="slide-shaders" tabindex="-1"><svg aria-hidden="true"><use href="#layers-icon"/></svg>Shaders</button>
+        <button type="button" role="tab" aria-selected="false" id="tab-wardrobe" aria-controls="slide-wardrobe" tabindex="-1"><svg aria-hidden="true"><use href="#shirt-icon"/></svg>Wardrobe</button>
+      </div>
+      <div class="gallery">
+        <figure role="tabpanel" tabindex="0" id="slide-home" aria-labelledby="tab-home">
+          <img src="assets/home.png" width="1280" height="820" alt="Fractal home with the Fabric 26.4.1 Play button and two saved instances.">
+          <figcaption>Play starts a fresh Minecraft process. Quick Play takes you straight to a saved world or server.</figcaption>
+        </figure>
+        <figure role="tabpanel" tabindex="0" id="slide-instances" aria-labelledby="tab-instances" hidden>
+          <img src="assets/instances.png" width="1280" height="820" alt="The Fractal library showing a Fabric setup and a separate Vanilla installation." loading="lazy">
+          <figcaption>Keep your vanilla worlds and modded setups separate. Share game settings across instances when you want to.</figcaption>
+        </figure>
+        <figure role="tabpanel" tabindex="0" id="slide-mods" aria-labelledby="tab-mods" hidden>
+          <img src="assets/mods.png" width="1280" height="820" alt="The Mods browser showing Modrinth and CurseForge sources for Fabric API." loading="lazy">
+          <figcaption>Search across Modrinth and CurseForge in one view. Install from Modrinth or open the original CurseForge listing.</figcaption>
+        </figure>
+        <figure role="tabpanel" tabindex="0" id="slide-shaders" aria-labelledby="tab-shaders" hidden>
+          <img src="assets/shaders.png" width="1280" height="820" alt="The shader catalog with previews of Complementary, BSL and other shader packs." loading="lazy">
+          <figcaption>Browse shader packs on Modrinth or import a ZIP. Fractal tells you when your instance needs Iris.</figcaption>
+        </figure>
+        <figure role="tabpanel" tabindex="0" id="slide-wardrobe" aria-labelledby="tab-wardrobe" hidden>
+          <img src="assets/wardrobe.png" width="1280" height="820" alt="The Orbit robot skin on a 3D model and a gallery of built-in skins." loading="lazy">
+          <figcaption>Rotate a skin, switch poses and preview a cape in 3D before changing your Minecraft profile.</figcaption>
+        </figure>
+        <button class="expand" type="button" aria-label="Enlarge screenshot"><svg aria-hidden="true"><use href="#expand-icon"/></svg></button>
+      </div>
+    </section>
+
+    <section class="wrap section privacy" id="privacy">
+      <div>
+        <div class="eyebrow">Privacy</div>
+        <h2>What stays local.<br>What goes online.</h2>
+        <p class="lead">Fractal runs natively in Rust. There’s no Fractal account to create and no launcher analytics to opt out of.</p>
+      </div>
+      <div class="details">
+        <h3>Your library</h3>
+        <p>Instances, backups, playtime and launcher settings live on your computer. Fractal doesn’t upload them to a cloud profile.</p>
+        <h3>Microsoft sign-in</h3>
+        <p>You sign in with Microsoft. Linux stores saved session credentials in your desktop keyring. Windows encrypts them for your user account with DPAPI.</p>
+        <h3>Game services and catalogs</h3>
+        <p>Sign-in, game downloads and updates contact Microsoft, Minecraft and loader services. Optional catalogs send requests to providers including Modrinth, Modpack Index for CurseForge listings, Mosaicary and CraftDex. Those providers can see your IP address and the searches you send them.</p>
+        <p>Minecraft, mods and servers have their own network behavior and privacy policies.</p>
+      </div>
+    </section>
+
+    <section class="wrap section performance" id="performance" aria-labelledby="startup-title">
+      <div class="eyebrow">Launcher speed test</div>
+      <h2 id="startup-title">Fractal vs Lunar Client</h2>
+      <p class="lead">The main button appeared after <strong>69 ms in Fractal</strong> and <strong>651 ms in Lunar Client</strong>. Watch both median runs in real time, then at quarter speed.</p>
+      <div class="startup-player">
+        <video id="startup-demo" poster="assets/startup-poster.jpg" width="1600" height="630" controls muted playsinline preload="none" aria-label="Fractal on the left and Lunar Client on the right, synchronized at startup" aria-describedby="startup-method">
+          <source src="assets/startup.mp4" type='video/mp4; codecs="avc1.640029"'>
+          <source src="assets/startup.webm" type='video/webm; codecs="vp9"'>
+        </video>
+        <button class="demo-action" type="button" aria-controls="startup-demo" hidden>
+          <svg aria-hidden="true"><use href="#play-icon"/></svg><span>Play demo</span>
+        </button>
+      </div>
+      <p class="notes demo-error" role="status" hidden>This browser couldn’t play the demo. <a href="assets/startup.mp4" download>Download the MP4</a> to watch it locally.</p>
+      <div class="results" aria-label="Launcher measurements" role="group">
+        <div>
+          <h3>Fractal <small>4.0.0</small></h3>
+          <dl>
+            <div><dt>Startup</dt><dd data-measure="startup" data-client="fractal">69 <small>ms</small></dd></div>
+            <div><dt>Idle memory</dt><dd data-measure="memory" data-client="fractal">102 <small>MiB</small></dd></div>
+            <div><dt>Idle CPU</dt><dd data-measure="cpu" data-client="fractal">&lt;0.2<small>%</small></dd></div>
+          </dl>
+        </div>
+        <div>
+          <h3>Lunar Client <small>3.8.13-ow</small></h3>
+          <dl>
+            <div><dt>Startup</dt><dd data-measure="startup" data-client="lunar">651 <small>ms</small></dd></div>
+            <div><dt>Idle memory</dt><dd data-measure="memory" data-client="lunar">461 <small>MiB</small></dd></div>
+            <div><dt>Idle CPU</dt><dd data-measure="cpu" data-client="lunar">&lt;0.2<small>%</small></dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="benchmark-info">
+        <div class="notes">
+          <p id="startup-method">All values are medians from five signed-out starts per launcher on the same Linux PC. Startup ends on the first frame showing “New instance” or “Login with Microsoft Account.” The test excludes Minecraft load times and in-game FPS.</p>
+          <details>
+            <summary>How we tested</summary>
+            <p>Each run started a fresh process with warm file caches. We opened the launchers separately, alternated which went first and synced the recordings at process start. We ran Lunar Client from its extracted Linux <a href="https://www.lunarclient.com/download">AppImage</a>.</p>
+            <p>Both launchers used an AMD Ryzen 7 9800X3D and a 1440 × 900 Xvfb virtual display with software OpenGL (llvmpipe). The frame sampler targeted 60 Hz.</p>
+            <p>Ten seconds after the main button appeared, we measured the launcher and all its child processes for six seconds. Memory is proportional set size (PSS), which splits shared memory across processes.</p>
+            <p>CPU usage of 100% equals one full core. Both idle readings were at or below the timer’s resolution of about 0.17% of one core, so we can’t distinguish their CPU usage.</p>
+            <p><a href="assets/benchmark-kit.zip" download>Download the test script and instructions (ZIP)</a></p>
+          </details>
+        </div>
+        <div class="benchmark-links">
+          <a href="assets/measurements.csv" download><svg aria-hidden="true"><use href="#download-icon"/></svg>Measurements <span>CSV</span></a>
+          <a href="assets/startup.mp4" download><svg aria-hidden="true"><use href="#download-icon"/></svg>Video <span>MP4</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section compare" id="compare">
+      <div class="eyebrow">Fractal vs Lunar Client</div>
+      <h2>Which settings start on?</h2>
+      <p class="lead">Fractal has no advertising or launcher analytics. Here’s how that compares with the defaults Lunar documents for its Minecraft client.</p>
+      <div class="table-wrap">
+        <table aria-label="Minecraft launcher privacy defaults">
+          <thead><tr><th scope="col">Privacy feature</th><th scope="col">Fractal 4.0</th><th scope="col">Lunar Client</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Launcher analytics</th><td>None collected</td><td>Enabled by default. You can turn them off in Privacy settings.</td></tr>
+            <tr><th scope="row">Personalized ads</th><td>No ads</td><td>Optimized Ads starts on. Lunar says it may share personal information with ad vendors.</td></tr>
+            <tr><th scope="row">Ad sharing controls</th><td>No opt-out needed</td><td>Lunar provides an opt-out through the launcher’s privacy preferences.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="notes">Check the details in <a href="https://www.lunarclient.com/legal/do-not-sell-or-share-my-personal-information">Lunar’s opt-out guide</a> and <a href="https://www.lunarclient.com/legal/privacy">privacy policy</a>. You can inspect <a href="downloads/Fractal-4.0-Source.zip" download>Fractal’s source code</a> yourself. This comparison covers launcher behavior only.</p>
+    </section>
+
+    <section class="wrap section downloads" id="downloads">
+      <div>
+        <div class="eyebrow">Windows &amp; Linux</div>
+        <h2>Download Fractal.</h2>
+        <p class="lead">You’ll need a Microsoft account that owns Minecraft Java Edition to play the full game.</p>
+      </div>
+      <div class="packages">
+        <a href="downloads/Fractal-Setup-x64.exe" download>
+          <span>Windows <small>64-bit installer · .exe</small></span>
+          <svg aria-hidden="true"><use href="#download-icon"/></svg>
+        </a>
+        <a href="downloads/Fractal-Linux.tar.gz" download>
+          <span>Linux <small>x86-64 archive · .tar.gz</small></span>
+          <svg aria-hidden="true"><use href="#download-icon"/></svg>
+        </a>
+        <a href="downloads/Fractal-4.0-Source.zip" download>
+          <span>Source code <small>Fractal 4.0 · .zip</small></span>
+          <svg aria-hidden="true"><use href="#code-icon"/></svg>
+        </a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="#top" aria-label="Back to top"><img src="assets/mark.svg" alt="" width="28" height="27">Fractal</a>
+    <div><p>An independent launcher. Unaffiliated with Mojang or Microsoft.</p><p>This site uses no cookies or analytics. <a href="assets/fonts.txt">Font licenses</a></p></div>
+  </footer>
+  <dialog id="download-dialog" aria-labelledby="choose">
+    <button class="close" aria-label="Close downloads" type="button"><svg aria-hidden="true"><use href="#close-icon"/></svg></button>
+    <h2 id="choose">Download Fractal</h2>
+  </dialog>
+  <dialog id="preview-dialog" aria-label="Launcher screenshot">
+    <button class="close" aria-label="Close preview" type="button"><svg aria-hidden="true"><use href="#close-icon"/></svg></button>
+    <img alt="">
+    <span class="pan">↔ &nbsp; Swipe to pan</span>
+  </dialog>
+</body>
+</html>
